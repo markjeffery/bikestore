@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: tomcatapp
+  labels:
+    app: tomcatapp
+spec:
+  containers:
+  - name: tomcat
+    image: tomcat:latest  # image
+    ports:
+    - containerPort: 8080
